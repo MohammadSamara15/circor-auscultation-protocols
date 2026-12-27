@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Reduced-site auscultation protocols for pediatric murmur screening: code and derived results"
+type: software
+authors:
+  - family-names: Samara
+    given-names: Mohammad Najeh
+    affiliation: "Jordan University of Science and Technology"
+  - family-names: Samara
+    given-names: Walla
+    affiliation: "The Hashemite University"
+  - family-names: Al-Obeidallah
+    given-names: Mahmoud
+    affiliation: "Cleveland Clinic Abu Dhabi"
+  - family-names: Harry
+    given-names: Kimberly
+    affiliation: "Binghamton University, State University of New York"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/MohammadSamara15/circor-auscultation-protocols"
+# doi: add the Zenodo DOI here after the first release
