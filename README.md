@@ -1,5 +1,7 @@
 # Reduced-site auscultation protocols for pediatric murmur screening
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25681774.svg)](https://doi.org/10.5281/zenodo.25681774)
+
 Code and derived results for the manuscript:
 
 > Samara, M.N.; Samara, W.; Al-Obeidallah, M.; Harry, K. *Threshold Transfer Bias in the Evaluation of Reduced-Site Auscultation Protocols for Pediatric Murmur Screening: A Sensitivity-Matched Analysis of the CirCor DigiScope Dataset.* Submitted to *Diagnostics* (MDPI).
@@ -64,7 +66,7 @@ This is an exploratory, retrospective analysis. Both campaigns were inspected be
 
 ## Citation
 
-If you use this code, please cite the article and the archived release (see `CITATION.cff`), and the CirCor dataset:
+If you use this code, please cite the article and the archived release, https://doi.org/10.5281/zenodo.25681774 (see `CITATION.cff`), and the CirCor dataset:
 
 - Oliveira, J. et al. The CirCor DigiScope dataset: from murmur detection to murmur classification. *IEEE J. Biomed. Health Inform.* 2022, 26, 2524–2535. https://doi.org/10.1109/JBHI.2021.3137048
 - Goldberger, A.L. et al. PhysioBank, PhysioToolkit, and PhysioNet. *Circulation* 2000, 101, e215–e220. https://doi.org/10.1161/01.CIR.101.23.e215
